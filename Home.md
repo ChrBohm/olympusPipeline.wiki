@@ -9,3 +9,5 @@ Auto slap
 
 
 Shotgrid like
+
+ACES workflow (quick convert hdr, textures)
