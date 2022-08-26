@@ -1,6 +1,6 @@
 FX Cache
 
-important:  o-o-o
+important:  o-o-o, big scenes
 dependencies
 (wichtigste Elemente der Pipeline (MartinEgger): Caching,Rendering,Asset control)
 Wedging
