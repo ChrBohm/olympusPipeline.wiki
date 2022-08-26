@@ -1,5 +1,10 @@
 FX Cache
 
+important:  o-o-o
+dependencies
+(wichtigste Elemente der Pipeline (MartinEgger): Caching,Rendering,Asset control)
+Wedging
+
 Cache autodeletion
 
 Farm control
